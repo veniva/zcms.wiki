@@ -6,10 +6,10 @@ If your preferred PHP framework is Zend Framework 2, then this is a good startin
 
 List of features:
 
-    * multi-language support: add/edit/delete different languages
-*         Translated into 3 languages: English, Spanish and Bulgarian
-*     add/edit/delete nested categories which contain the website content
-*     add/edit/delete content pages
-*     Sort pages and categories by desired order
-*     add/edit/delete users with different privileges
-*     SEO friendly URL's
+* multi-language support: add/edit/delete different languages
+* * Translated into 3 languages: English, Spanish and Bulgarian
+* add/edit/delete nested categories which contain the website content
+* add/edit/delete content pages
+* Sort pages and categories by desired order
+* add/edit/delete users with different privileges
+* SEO friendly URL's
