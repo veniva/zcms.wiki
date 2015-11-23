@@ -11,4 +11,4 @@ Now visit the public_html folder of the application via the browser. This is the
 Visit the public_html/admin to setup an account for the administration panel and enter some data
 
 ***
-For further configuration go to the Configuration page
+For further configuration go to the [Configuration page](https://github.com/veniva/zcms/wiki/Configuration)
