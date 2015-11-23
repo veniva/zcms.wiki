@@ -1,0 +1,3 @@
+1. To configure a database source make the necessary changes to /config/autoload/database.local.php
+Initially there are three DB sample configurations provided for your convenience - SQLite, MySQL, PostgreSQL. The second and the third are commented out and the first one - SQLite is active.
+2. It is recommended that you specify custom 'salt' and 'cost' for the bcrypt algorithm used for password encryption. To do so copy /config/autoload/crypt.local.php.dist to /config/autoload/crypt.local.php and make the necessary changes
