@@ -9,3 +9,6 @@ Note: it contains three sample configurations. The second and third are respecti
 
 Now visit the public_html folder of the application via the browser. This is the front end which is currently empty.
 Visit the public_html/admin to setup an account for the administration panel and enter some data
+
+***
+For further configuration go to the Configuration page
