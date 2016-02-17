@@ -6,9 +6,9 @@ Web server: all [handled byZF2](http://framework.zend.com/manual/current/en/ref/
 Database: all [handled by Doctrine 2](http://docs.doctrine-project.org/projects/doctrine-dbal/en/latest/reference/configuration.html#driver), incl. MySQL, PostgreSQL, SQLite and more 
   
 Installation:  
-1. Download or using composer run:  
-`php composer.phar create-project veniva/zcms [my-app-name]`  
-replacing the [my-app-name] with a name of a directory, and go to step 3  
+1. Download or using composer run:
+`php composer.phar create-project veniva/zcms [my-app-name]`
+replacing the [my-app-name] with a name of a directory, and go to step 4  
 2. Put under the server root  
 3. Scroll to the zcms's root folder and run composer update  
 4. Scroll to config/autoload and rename database.local.php.dist into database.local.php  
